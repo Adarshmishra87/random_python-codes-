@@ -1,0 +1,4 @@
+[LOG] Saving to file
+[INFO] Saving to file
+[LOG] He is devil himself
+[INFO] He is devil himself
